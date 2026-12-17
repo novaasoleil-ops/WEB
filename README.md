@@ -1,21 +1,22 @@
-# Morrow Coffee House — premium café website
+# Morrow Coffee House — Uganda café website
 
-A responsive four-page coffee shop website concept with a cinematic Three.js coffee-cup hero and subtle motion throughout.
+Premium, responsive coffee-house storefront concept for a single café in Kampala, Uganda. Includes a cinematic Three.js coffee-cup hero, customer ordering flow, a staff order dashboard and a stock-control screen.
 
-## Pages
-- `index.html` — animated 3D homepage, featured drinks, visit information
-- `menu.html` — coffee, iced drinks, tea, pastries and snacks with category filters
-- `order.html` — interactive cart, quantities, subtotal and WhatsApp order-message handoff
-- `contact.html` — café details and contact form
+## Customer pages
+- `index.html` — cinematic homepage and featured drinks
+- `menu.html` — menu and category filters, illustrative prices in UGX
+- `order.html` — cart, quantities, customer details, pickup/delivery preference and demo payment choices
+- `contact.html` — contact information and enquiry form
 
-## Visual direction
-Warm espresso browns, cream, muted caramel, editorial serif typography, slow transitions, floating 3D coffee cup and restrained motion. Responsive layouts for desktop and mobile, with reduced-motion support.
+## Staff tools
+- `admin.html` — order queue, status updates and daily demo sales summary
+- `inventory.html` — sample ingredient stock, editable quantities, low-stock alerts and add-item form
 
 ## Run locally
-Open `index.html` in a browser or use a local static server (e.g. VS Code Live Server).
+Open `index.html` in a browser or use VS Code Live Server. Place a test order, then open `admin.html` in the same browser to see it in the staff queue. Inventory edits persist in that browser.
 
-## Before launch
-Replace sample café address, phone number, email, hours, menu items and prices with the real details. The menu and prices are sample RWF content. The order page opens a WhatsApp share link; add the café's international WhatsApp number in `assets/js/order.js` by changing `https://wa.me/?text=` to `https://wa.me/250XXXXXXXXX?text=`. The contact form uses a demo email address in `assets/js/main.js`. Images are remote Unsplash URLs. Three.js loads from jsDelivr and the hero should degrade gracefully if WebGL/CDN is unavailable.
+## Important demo limitations
+Order and inventory data use browser localStorage: they are not shared across devices or staff members and can be cleared with browser data. Demo payments do not charge money or verify transactions. No real authentication, payment gateway, database, tax or delivery integration is configured. Connect a secure backend/database and staff login before operating this as a live business. Replace the illustrative menu/prices, exact Kampala address, phone, email, opening hours and WhatsApp number before launch. The order flow opens WhatsApp's share composer without a preconfigured business number. The contact form uses a demo email placeholder.
 
-## Netlify
-Connect this repository to Netlify and publish the repository root. No build command is required; publish directory: `.`.
+## Hosting
+Connect the repository to Netlify and publish the repository root (`.`); no build command is required.
