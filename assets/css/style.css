@@ -10,3 +10,8 @@
 @media(max-width:1000px){.order-layout{grid-template-columns:1fr;gap:35px}.cart-panel{position:static}.order-products{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.order-layout{padding:55px 6% 75px}.order-heading{display:block}.order-filters{margin-top:20px}.order-products{grid-template-columns:1fr}.order-product{grid-template-columns:95px 1fr}.menu-order-cta{display:block;padding:35px 25px}.menu-order-cta .btn{margin-top:25px}.motion-banner{min-height:370px}.floating-bean{opacity:.45}.cart-panel{padding:22px}.order-product-info h3{font-size:19px}}
 @media(prefers-reduced-motion:reduce){.scene-glow,.floating-bean,.order-product-art:before{animation:none!important}.reveal{opacity:1;transform:none}}
+
+/* Homepage coffee cup hero visual */
+.hero-cup-photo{position:absolute;z-index:2;width:min(49vw,650px);height:min(49vw,650px);max-height:78vh;object-fit:cover;object-position:center;border-radius:50%;top:50%;left:55%;transform:translate(-50%,-50%);border:1px solid rgba(218,185,142,.32);box-shadow:0 28px 100px rgba(0,0,0,.42),0 0 75px rgba(198,167,125,.13);mask-image:radial-gradient(circle, #000 58%, rgba(0,0,0,.92) 68%, transparent 78%);}
+@media(max-width:850px){.hero-cup-photo{width:min(70vw,520px);height:min(70vw,520px);max-height:58vh;left:63%;top:56%;opacity:.92}}
+@media(max-width:520px){.hero-cup-photo{width:88vw;height:88vw;max-height:48vh;left:58%;top:56%;opacity:.8}}
